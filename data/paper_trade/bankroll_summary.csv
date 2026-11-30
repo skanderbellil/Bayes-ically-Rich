@@ -1,7 +1,7 @@
 strategy,file,capital,stake_frac,final_equity,total_return,realized,unrealized,max_dd,trades_taken,trades_skipped,still_open,edge_tstat,n_resolved
 Smart Flow,smart_flow_positions.csv,1000.0,0.1,475.36,-0.5246,-250.74,-273.9,-0.4057,23,12585,9,-2.0226,11669
 Smart Flow (ROI),smart_flow_roi_positions.csv,1000.0,0.1,2352.14,1.3521,562.11,790.03,-0.27,34,671,13,-1.9603,452
-Mid-priced YES,midprice_yes_positions.csv,1000.0,0.1,1158.8,0.1588,-75.06,233.86,-0.5108,20,801,6,-0.1866,805
+Mid-priced YES,midprice_yes_positions.csv,1000.0,0.1,1158.8,0.1588,-75.06,233.86,-0.5108,20,801,6,-0.2002,806
 Dip-Confirm YES,dip_confirm_positions.csv,1000.0,0.1,2045.45,1.0454,-94.68,1140.13,-0.4195,18,468,8,-2.2161,480
-Macro (Fed cuts),macro_positions.csv,1000.0,0.1,1050.72,0.0507,0.0,50.72,0.0,2,0,2,,0
-GLOBAL (equal-weight),,5000.0,0.1,7082.47,0.4165,141.64,1940.83,,,,,,
+Macro (Fed cuts),macro_positions.csv,1000.0,0.1,1050.49,0.0505,0.0,50.49,0.0,2,0,2,,0
+GLOBAL (equal-weight),,5000.0,0.1,7082.25,0.4164,141.64,1940.61,,,,,,
