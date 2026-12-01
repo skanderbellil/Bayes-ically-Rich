@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01 20:31 UTC",
+  "generated": "2026-12-01 23:26 UTC",
   "standard": {
     "min_events": 30,
     "t_min": 2.0,
@@ -14,21 +14,21 @@
   "per_sleeve": {
     "Regime (geo-calm)": {
       "sleeve": "Regime (geo-calm)",
-      "trades": 116,
+      "trades": 117,
       "events": 73,
       "trades_per_event": 1.6,
       "edge": -0.046,
       "t": -1.89,
       "ci95": [
-        -0.0937,
-        0.0018
+        -0.0938,
+        0.0017
       ],
       "mc_bar": 2.93,
       "oos_n": 22,
-      "oos_edge": -0.0411,
-      "net_cost": -0.0347,
-      "net_stress": -0.0497,
-      "boot_p": 0.9617,
+      "oos_edge": -0.0414,
+      "net_cost": -0.0348,
+      "net_stress": -0.0498,
+      "boot_p": 0.9621,
       "top1": 0.197,
       "verdict": "KILLED",
       "reasons": [
