@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01 07:39 UTC",
+  "generated": "2026-12-01 09:33 UTC",
   "standard": {
     "min_events": 30,
     "t_min": 2.0,
@@ -149,21 +149,21 @@
     },
     "Smart Flow": {
       "sleeve": "Smart Flow",
-      "trades": 11681,
+      "trades": 11682,
       "events": 165,
       "trades_per_event": 70.8,
-      "edge": -0.0095,
+      "edge": -0.0094,
       "t": -1.23,
       "ci95": [
-        -0.0245,
+        -0.0244,
         0.0056
       ],
       "mc_bar": 2.93,
       "oos_n": 50,
-      "oos_edge": -0.0184,
+      "oos_edge": -0.0181,
       "net_cost": -0.013,
       "net_stress": -0.028,
-      "boot_p": 0.8983,
+      "boot_p": 0.8968,
       "top1": 0.003,
       "verdict": "KILLED",
       "reasons": [
@@ -203,21 +203,21 @@
     },
     "Smart Flow (indep exp)": {
       "sleeve": "Smart Flow (indep exp)",
-      "trades": 10746,
+      "trades": 10748,
       "events": 136,
       "trades_per_event": 79.0,
-      "edge": -0.0093,
-      "t": -1.15,
+      "edge": -0.0091,
+      "t": -1.12,
       "ci95": [
-        -0.0252,
-        0.0066
+        -0.025,
+        0.0068
       ],
       "mc_bar": 2.93,
       "oos_n": 41,
-      "oos_edge": -0.0162,
+      "oos_edge": -0.0155,
       "net_cost": -0.0145,
       "net_stress": -0.0295,
-      "boot_p": 0.8749,
+      "boot_p": 0.8701,
       "top1": 0.004,
       "verdict": "KILLED",
       "reasons": [
@@ -346,21 +346,21 @@
     },
     "SF independent": {
       "sleeve": "SF independent",
-      "trades": 8878,
+      "trades": 8880,
       "events": 136,
       "trades_per_event": 65.3,
-      "edge": -0.0022,
-      "t": -0.23,
+      "edge": -0.0019,
+      "t": -0.2,
       "ci95": [
-        -0.0206,
-        0.0163
+        -0.0203,
+        0.0165
       ],
       "mc_bar": 2.93,
       "oos_n": 41,
-      "oos_edge": 0.0043,
+      "oos_edge": 0.0052,
       "net_cost": -0.0134,
       "net_stress": -0.0284,
-      "boot_p": 0.5939,
+      "boot_p": 0.5817,
       "top1": 0.004,
       "verdict": "KILLED",
       "reasons": [
