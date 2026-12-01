@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01 01:01 UTC",
+  "generated": "2026-12-01 01:37 UTC",
   "standard": {
     "min_events": 30,
     "t_min": 2.0,
@@ -14,20 +14,20 @@
   "per_sleeve": {
     "Regime (geo-calm)": {
       "sleeve": "Regime (geo-calm)",
-      "trades": 114,
-      "events": 72,
+      "trades": 115,
+      "events": 73,
       "trades_per_event": 1.6,
-      "edge": -0.0463,
-      "t": -1.88,
+      "edge": -0.0459,
+      "t": -1.89,
       "ci95": [
-        -0.0946,
-        0.0021
+        -0.0936,
+        0.0018
       ],
       "mc_bar": 2.93,
       "oos_n": 22,
-      "oos_edge": -0.0486,
-      "net_cost": -0.0349,
-      "net_stress": -0.0499,
+      "oos_edge": -0.0411,
+      "net_cost": -0.0348,
+      "net_stress": -0.0498,
       "boot_p": 0.9616,
       "top1": 0.197,
       "verdict": "KILLED",
@@ -55,7 +55,7 @@
       "oos_edge": -0.0054,
       "net_cost": -0.009,
       "net_stress": -0.024,
-      "boot_p": 0.4823,
+      "boot_p": 0.4861,
       "top1": 0.015,
       "verdict": "KILLED",
       "reasons": [
@@ -82,7 +82,7 @@
       "oos_edge": -0.0336,
       "net_cost": -0.0261,
       "net_stress": -0.0411,
-      "boot_p": 0.8289,
+      "boot_p": 0.8365,
       "top1": 0.034,
       "verdict": "KILLED",
       "reasons": [
@@ -109,7 +109,7 @@
       "oos_edge": -0.0643,
       "net_cost": -0.0223,
       "net_stress": -0.0373,
-      "boot_p": 0.8128,
+      "boot_p": 0.8162,
       "top1": 0.023,
       "verdict": "KILLED",
       "reasons": [
@@ -136,7 +136,7 @@
       "oos_edge": -0.0098,
       "net_cost": -0.0214,
       "net_stress": -0.0364,
-      "boot_p": 0.6859,
+      "boot_p": 0.6876,
       "top1": 0.014,
       "verdict": "KILLED",
       "reasons": [
@@ -163,7 +163,7 @@
       "oos_edge": -0.0181,
       "net_cost": -0.013,
       "net_stress": -0.028,
-      "boot_p": 0.8901,
+      "boot_p": 0.8963,
       "top1": 0.003,
       "verdict": "KILLED",
       "reasons": [
@@ -190,7 +190,7 @@
       "oos_edge": -0.0381,
       "net_cost": -0.0418,
       "net_stress": -0.0568,
-      "boot_p": 0.9164,
+      "boot_p": 0.9175,
       "top1": 0.045,
       "verdict": "KILLED",
       "reasons": [
@@ -217,7 +217,7 @@
       "oos_edge": -0.0158,
       "net_cost": -0.0145,
       "net_stress": -0.0295,
-      "boot_p": 0.8743,
+      "boot_p": 0.8728,
       "top1": 0.004,
       "verdict": "KILLED",
       "reasons": [
@@ -253,7 +253,7 @@
       "oos_edge": -0.0195,
       "net_cost": -0.0493,
       "net_stress": -0.0643,
-      "boot_p": 0.8269,
+      "boot_p": 0.828,
       "top1": 0.029,
       "verdict": "KILLED",
       "reasons": [
@@ -280,7 +280,7 @@
       "oos_edge": 0.102,
       "net_cost": -0.0124,
       "net_stress": -0.0274,
-      "boot_p": 0.2725,
+      "boot_p": 0.2756,
       "top1": 0.09,
       "verdict": "KILLED",
       "reasons": [
@@ -306,7 +306,7 @@
       "oos_edge": -0.0571,
       "net_cost": -0.0153,
       "net_stress": -0.0303,
-      "boot_p": 0.9301,
+      "boot_p": 0.9305,
       "top1": 0.001,
       "verdict": "KILLED",
       "reasons": [
@@ -333,7 +333,7 @@
       "oos_edge": -0.0001,
       "net_cost": -0.021,
       "net_stress": -0.036,
-      "boot_p": 0.8362,
+      "boot_p": 0.8385,
       "top1": 0.001,
       "verdict": "KILLED",
       "reasons": [
@@ -360,7 +360,7 @@
       "oos_edge": 0.0051,
       "net_cost": -0.0134,
       "net_stress": -0.0284,
-      "boot_p": 0.5792,
+      "boot_p": 0.5858,
       "top1": 0.004,
       "verdict": "KILLED",
       "reasons": [
@@ -386,7 +386,7 @@
       "oos_edge": -0.0765,
       "net_cost": -0.02,
       "net_stress": -0.035,
-      "boot_p": 0.9456,
+      "boot_p": 0.945,
       "top1": 0.013,
       "verdict": "KILLED",
       "reasons": [
