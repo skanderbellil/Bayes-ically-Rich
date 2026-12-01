@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01 14:32 UTC",
+  "generated": "2026-12-01 16:34 UTC",
   "standard": {
     "min_events": 30,
     "t_min": 2.0,
@@ -41,21 +41,21 @@
     },
     "YES [10\u201350%]": {
       "sleeve": "YES [10\u201350%]",
-      "trades": 810,
+      "trades": 811,
       "events": 153,
       "trades_per_event": 5.3,
-      "edge": 0.0001,
-      "t": 0.0,
+      "edge": -0.0001,
+      "t": -0.01,
       "ci95": [
-        -0.0338,
-        0.0339
+        -0.0341,
+        0.0338
       ],
       "mc_bar": 2.93,
       "oos_n": 46,
-      "oos_edge": -0.0082,
-      "net_cost": -0.0095,
-      "net_stress": -0.0245,
-      "boot_p": 0.5061,
+      "oos_edge": -0.0088,
+      "net_cost": -0.01,
+      "net_stress": -0.025,
+      "boot_p": 0.511,
       "top1": 0.015,
       "verdict": "KILLED",
       "reasons": [
@@ -122,21 +122,21 @@
     },
     "YES [20\u201340%]": {
       "sleeve": "YES [20\u201340%]",
-      "trades": 434,
-      "events": 131,
+      "trades": 435,
+      "events": 132,
       "trades_per_event": 3.3,
-      "edge": -0.0138,
-      "t": -0.51,
+      "edge": -0.0166,
+      "t": -0.61,
       "ci95": [
-        -0.0671,
-        0.0395
+        -0.0697,
+        0.0366
       ],
       "mc_bar": 2.93,
       "oos_n": 40,
-      "oos_edge": -0.0098,
-      "net_cost": -0.0214,
-      "net_stress": -0.0364,
-      "boot_p": 0.6876,
+      "oos_edge": -0.0377,
+      "net_cost": -0.0222,
+      "net_stress": -0.0372,
+      "boot_p": 0.7347,
       "top1": 0.014,
       "verdict": "KILLED",
       "reasons": [
@@ -163,7 +163,7 @@
       "oos_edge": -0.0181,
       "net_cost": -0.013,
       "net_stress": -0.028,
-      "boot_p": 0.8968,
+      "boot_p": 0.8913,
       "top1": 0.003,
       "verdict": "KILLED",
       "reasons": [
@@ -190,7 +190,7 @@
       "oos_edge": -0.0381,
       "net_cost": -0.0418,
       "net_stress": -0.0568,
-      "boot_p": 0.9175,
+      "boot_p": 0.9174,
       "top1": 0.045,
       "verdict": "KILLED",
       "reasons": [
@@ -217,7 +217,7 @@
       "oos_edge": -0.0155,
       "net_cost": -0.0145,
       "net_stress": -0.0295,
-      "boot_p": 0.8701,
+      "boot_p": 0.8661,
       "top1": 0.004,
       "verdict": "KILLED",
       "reasons": [
@@ -239,21 +239,21 @@
     },
     "Dip-Confirm YES": {
       "sleeve": "Dip-Confirm YES",
-      "trades": 482,
+      "trades": 483,
       "events": 140,
-      "trades_per_event": 3.4,
-      "edge": -0.027,
+      "trades_per_event": 3.5,
+      "edge": -0.0269,
       "t": -1.07,
       "ci95": [
-        -0.0765,
-        0.0224
+        -0.0763,
+        0.0225
       ],
       "mc_bar": 2.93,
       "oos_n": 42,
-      "oos_edge": -0.0271,
-      "net_cost": -0.05,
-      "net_stress": -0.065,
-      "boot_p": 0.8555,
+      "oos_edge": -0.0267,
+      "net_cost": -0.0507,
+      "net_stress": -0.0657,
+      "boot_p": 0.8588,
       "top1": 0.029,
       "verdict": "KILLED",
       "reasons": [
@@ -280,7 +280,7 @@
       "oos_edge": 0.102,
       "net_cost": -0.0124,
       "net_stress": -0.0274,
-      "boot_p": 0.2781,
+      "boot_p": 0.2757,
       "top1": 0.09,
       "verdict": "KILLED",
       "reasons": [
@@ -306,7 +306,7 @@
       "oos_edge": -0.0661,
       "net_cost": -0.0154,
       "net_stress": -0.0304,
-      "boot_p": 0.9493,
+      "boot_p": 0.947,
       "top1": 0.001,
       "verdict": "KILLED",
       "reasons": [
@@ -333,7 +333,7 @@
       "oos_edge": -0.0001,
       "net_cost": -0.021,
       "net_stress": -0.036,
-      "boot_p": 0.836,
+      "boot_p": 0.8379,
       "top1": 0.001,
       "verdict": "KILLED",
       "reasons": [
@@ -360,7 +360,7 @@
       "oos_edge": 0.0052,
       "net_cost": -0.0134,
       "net_stress": -0.0284,
-      "boot_p": 0.5839,
+      "boot_p": 0.5815,
       "top1": 0.004,
       "verdict": "KILLED",
       "reasons": [
@@ -386,7 +386,7 @@
       "oos_edge": -0.0696,
       "net_cost": -0.0199,
       "net_stress": -0.0349,
-      "boot_p": 0.9395,
+      "boot_p": 0.943,
       "top1": 0.013,
       "verdict": "KILLED",
       "reasons": [
