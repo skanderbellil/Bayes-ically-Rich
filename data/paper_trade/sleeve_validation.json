@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01 01:37 UTC",
+  "generated": "2026-12-01 02:38 UTC",
   "standard": {
     "min_events": 30,
     "t_min": 2.0,
@@ -149,21 +149,21 @@
     },
     "Smart Flow": {
       "sleeve": "Smart Flow",
-      "trades": 11678,
+      "trades": 11679,
       "events": 165,
       "trades_per_event": 70.8,
-      "edge": -0.0094,
-      "t": -1.22,
+      "edge": -0.0092,
+      "t": -1.2,
       "ci95": [
-        -0.0244,
-        0.0057
+        -0.0242,
+        0.0058
       ],
       "mc_bar": 2.93,
       "oos_n": 50,
-      "oos_edge": -0.0181,
+      "oos_edge": -0.0175,
       "net_cost": -0.013,
       "net_stress": -0.028,
-      "boot_p": 0.8963,
+      "boot_p": 0.8922,
       "top1": 0.003,
       "verdict": "KILLED",
       "reasons": [
@@ -203,21 +203,21 @@
     },
     "Smart Flow (indep exp)": {
       "sleeve": "Smart Flow (indep exp)",
-      "trades": 10743,
+      "trades": 10744,
       "events": 136,
       "trades_per_event": 79.0,
-      "edge": -0.0092,
-      "t": -1.14,
+      "edge": -0.009,
+      "t": -1.11,
       "ci95": [
-        -0.0251,
-        0.0067
+        -0.0249,
+        0.0069
       ],
       "mc_bar": 2.93,
       "oos_n": 41,
-      "oos_edge": -0.0158,
+      "oos_edge": -0.0151,
       "net_cost": -0.0145,
       "net_stress": -0.0295,
-      "boot_p": 0.8728,
+      "boot_p": 0.8667,
       "top1": 0.004,
       "verdict": "KILLED",
       "reasons": [
@@ -346,21 +346,21 @@
     },
     "SF independent": {
       "sleeve": "SF independent",
-      "trades": 8876,
+      "trades": 8877,
       "events": 136,
       "trades_per_event": 65.3,
-      "edge": -0.0019,
-      "t": -0.2,
+      "edge": -0.0017,
+      "t": -0.18,
       "ci95": [
-        -0.0203,
-        0.0165
+        -0.0201,
+        0.0167
       ],
       "mc_bar": 2.93,
       "oos_n": 41,
-      "oos_edge": 0.0051,
-      "net_cost": -0.0134,
-      "net_stress": -0.0284,
-      "boot_p": 0.5858,
+      "oos_edge": 0.0058,
+      "net_cost": -0.0133,
+      "net_stress": -0.0283,
+      "boot_p": 0.5781,
       "top1": 0.004,
       "verdict": "KILLED",
       "reasons": [
