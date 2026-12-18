@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18 05:24 UTC",
+  "generated": "2026-12-18 13:22 UTC",
   "standard": {
     "min_events": 30,
     "t_min": 2.0,
@@ -41,21 +41,21 @@
     },
     "YES [10\u201350%]": {
       "sleeve": "YES [10\u201350%]",
-      "trades": 844,
-      "events": 166,
+      "trades": 845,
+      "events": 167,
       "trades_per_event": 5.1,
-      "edge": 0.0032,
-      "t": 0.19,
+      "edge": 0.0026,
+      "t": 0.15,
       "ci95": [
-        -0.0304,
-        0.0368
+        -0.0309,
+        0.036
       ],
       "mc_bar": 2.93,
-      "oos_n": 50,
-      "oos_edge": -0.0169,
-      "net_cost": -0.0098,
-      "net_stress": -0.0248,
-      "boot_p": 0.4234,
+      "oos_n": 51,
+      "oos_edge": -0.0188,
+      "net_cost": -0.0099,
+      "net_stress": -0.0249,
+      "boot_p": 0.4416,
       "top1": 0.015,
       "verdict": "KILLED",
       "reasons": [
@@ -68,21 +68,21 @@
     },
     "YES [10\u201320%]": {
       "sleeve": "YES [10\u201320%]",
-      "trades": 339,
-      "events": 136,
+      "trades": 340,
+      "events": 137,
       "trades_per_event": 2.5,
-      "edge": -0.0216,
-      "t": -0.97,
+      "edge": -0.0223,
+      "t": -1.0,
       "ci95": [
-        -0.0655,
-        0.0222
+        -0.0658,
+        0.0213
       ],
       "mc_bar": 2.93,
-      "oos_n": 41,
-      "oos_edge": -0.0171,
-      "net_cost": -0.0268,
-      "net_stress": -0.0418,
-      "boot_p": 0.8293,
+      "oos_n": 42,
+      "oos_edge": -0.0193,
+      "net_cost": -0.0271,
+      "net_stress": -0.0421,
+      "boot_p": 0.8365,
       "top1": 0.034,
       "verdict": "KILLED",
       "reasons": [
@@ -95,21 +95,21 @@
     },
     "YES [10\u201330%]": {
       "sleeve": "YES [10\u201330%]",
-      "trades": 513,
-      "events": 150,
+      "trades": 514,
+      "events": 151,
       "trades_per_event": 3.4,
-      "edge": -0.0281,
-      "t": -1.48,
+      "edge": -0.0286,
+      "t": -1.51,
       "ci95": [
-        -0.0653,
-        0.0092
+        -0.0657,
+        0.0084
       ],
       "mc_bar": 2.93,
-      "oos_n": 45,
-      "oos_edge": -0.0974,
-      "net_cost": -0.0269,
-      "net_stress": -0.0419,
-      "boot_p": 0.9293,
+      "oos_n": 46,
+      "oos_edge": -0.0976,
+      "net_cost": -0.0271,
+      "net_stress": -0.0421,
+      "boot_p": 0.93,
       "top1": 0.023,
       "verdict": "KILLED",
       "reasons": [
@@ -136,7 +136,7 @@
       "oos_edge": -0.082,
       "net_cost": -0.0238,
       "net_stress": -0.0388,
-      "boot_p": 0.7671,
+      "boot_p": 0.7725,
       "top1": 0.013,
       "verdict": "KILLED",
       "reasons": [
@@ -149,21 +149,21 @@
     },
     "Smart Flow": {
       "sleeve": "Smart Flow",
-      "trades": 11774,
+      "trades": 11775,
       "events": 180,
       "trades_per_event": 65.4,
-      "edge": -0.0013,
-      "t": -0.15,
+      "edge": -0.0034,
+      "t": -0.4,
       "ci95": [
-        -0.0185,
-        0.0159
+        -0.0202,
+        0.0134
       ],
       "mc_bar": 2.93,
       "oos_n": 55,
-      "oos_edge": 0.0093,
+      "oos_edge": 0.0024,
       "net_cost": -0.0127,
       "net_stress": -0.0277,
-      "boot_p": 0.5667,
+      "boot_p": 0.6632,
       "top1": 0.003,
       "verdict": "KILLED",
       "reasons": [
@@ -189,7 +189,7 @@
       "oos_edge": -0.0388,
       "net_cost": -0.0424,
       "net_stress": -0.0574,
-      "boot_p": 0.9192,
+      "boot_p": 0.9204,
       "top1": 0.045,
       "verdict": "KILLED",
       "reasons": [
@@ -202,21 +202,21 @@
     },
     "Smart Flow (indep exp)": {
       "sleeve": "Smart Flow (indep exp)",
-      "trades": 10839,
+      "trades": 10840,
       "events": 150,
       "trades_per_event": 72.3,
-      "edge": 0.0029,
-      "t": 0.3,
+      "edge": 0.0003,
+      "t": 0.03,
       "ci95": [
-        -0.016,
-        0.0217
+        -0.0181,
+        0.0187
       ],
       "mc_bar": 2.93,
       "oos_n": 45,
-      "oos_edge": 0.0246,
+      "oos_edge": 0.0159,
       "net_cost": -0.0141,
       "net_stress": -0.0291,
-      "boot_p": 0.3915,
+      "boot_p": 0.5012,
       "top1": 0.004,
       "verdict": "KILLED",
       "reasons": [
@@ -251,7 +251,7 @@
       "oos_edge": -0.0476,
       "net_cost": -0.0472,
       "net_stress": -0.0622,
-      "boot_p": 0.7504,
+      "boot_p": 0.7486,
       "top1": 0.028,
       "verdict": "KILLED",
       "reasons": [
@@ -278,7 +278,7 @@
       "oos_edge": 0.0835,
       "net_cost": -0.0148,
       "net_stress": -0.0298,
-      "boot_p": 0.3579,
+      "boot_p": 0.3648,
       "top1": 0.09,
       "verdict": "KILLED",
       "reasons": [
@@ -290,21 +290,21 @@
     },
     "Smart Flow \u2229 band .30\u2013.70": {
       "sleeve": "Smart Flow \u2229 band .30\u2013.70",
-      "trades": 5501,
+      "trades": 5502,
       "events": 167,
       "trades_per_event": 32.9,
-      "edge": -0.0264,
-      "t": -1.7,
+      "edge": -0.0287,
+      "t": -1.86,
       "ci95": [
-        -0.0568,
-        0.0041
+        -0.0588,
+        0.0015
       ],
       "mc_bar": 2.93,
       "oos_n": 51,
-      "oos_edge": -0.0688,
-      "net_cost": -0.0154,
-      "net_stress": -0.0304,
-      "boot_p": 0.9568,
+      "oos_edge": -0.0763,
+      "net_cost": -0.0155,
+      "net_stress": -0.0305,
+      "boot_p": 0.9695,
       "top1": 0.001,
       "verdict": "KILLED",
       "reasons": [
@@ -331,7 +331,7 @@
       "oos_edge": -0.0001,
       "net_cost": -0.021,
       "net_stress": -0.036,
-      "boot_p": 0.8401,
+      "boot_p": 0.8413,
       "top1": 0.001,
       "verdict": "KILLED",
       "reasons": [
@@ -344,21 +344,21 @@
     },
     "SF independent": {
       "sleeve": "SF independent",
-      "trades": 8965,
+      "trades": 8966,
       "events": 150,
       "trades_per_event": 59.8,
-      "edge": 0.009,
-      "t": 0.85,
+      "edge": 0.0064,
+      "t": 0.62,
       "ci95": [
-        -0.0117,
-        0.0298
+        -0.0139,
+        0.0268
       ],
       "mc_bar": 2.93,
       "oos_n": 45,
-      "oos_edge": 0.0401,
+      "oos_edge": 0.0314,
       "net_cost": -0.0129,
       "net_stress": -0.0279,
-      "boot_p": 0.2005,
+      "boot_p": 0.2718,
       "top1": 0.004,
       "verdict": "KILLED",
       "reasons": [
