@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-19 04:23 UTC",
+  "generated": "2026-12-19 06:28 UTC",
   "standard": {
     "min_events": 30,
     "t_min": 2.0,
@@ -149,21 +149,21 @@
     },
     "Smart Flow": {
       "sleeve": "Smart Flow",
-      "trades": 11776,
+      "trades": 11777,
       "events": 181,
       "trades_per_event": 65.1,
-      "edge": -0.0018,
-      "t": -0.21,
+      "edge": -0.0023,
+      "t": -0.27,
       "ci95": [
-        -0.0188,
-        0.0152
+        -0.0192,
+        0.0145
       ],
       "mc_bar": 2.93,
       "oos_n": 55,
-      "oos_edge": 0.0049,
+      "oos_edge": 0.0033,
       "net_cost": -0.0127,
       "net_stress": -0.0277,
-      "boot_p": 0.5885,
+      "boot_p": 0.6113,
       "top1": 0.003,
       "verdict": "KILLED",
       "reasons": [
@@ -202,21 +202,21 @@
     },
     "Smart Flow (indep exp)": {
       "sleeve": "Smart Flow (indep exp)",
-      "trades": 10841,
+      "trades": 10842,
       "events": 151,
       "trades_per_event": 71.8,
-      "edge": 0.0019,
-      "t": 0.2,
+      "edge": 0.0014,
+      "t": 0.15,
       "ci95": [
-        -0.0166,
-        0.0205
+        -0.017,
+        0.0199
       ],
       "mc_bar": 2.93,
       "oos_n": 46,
-      "oos_edge": 0.021,
+      "oos_edge": 0.0195,
       "net_cost": -0.0141,
       "net_stress": -0.0291,
-      "boot_p": 0.4377,
+      "boot_p": 0.458,
       "top1": 0.004,
       "verdict": "KILLED",
       "reasons": [
@@ -344,21 +344,21 @@
     },
     "SF independent": {
       "sleeve": "SF independent",
-      "trades": 8967,
+      "trades": 8968,
       "events": 151,
       "trades_per_event": 59.4,
-      "edge": 0.008,
-      "t": 0.77,
+      "edge": 0.0076,
+      "t": 0.73,
       "ci95": [
-        -0.0124,
-        0.0285
+        -0.0128,
+        0.0279
       ],
       "mc_bar": 2.93,
       "oos_n": 46,
-      "oos_edge": 0.0362,
+      "oos_edge": 0.0346,
       "net_cost": -0.0129,
       "net_stress": -0.0279,
-      "boot_p": 0.2226,
+      "boot_p": 0.2357,
       "top1": 0.004,
       "verdict": "KILLED",
       "reasons": [
