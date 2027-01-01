@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01 13:22 UTC",
+  "generated": "2027-01-01 14:22 UTC",
   "standard": {
     "min_events": 30,
     "t_min": 2.0,
@@ -175,21 +175,21 @@
     },
     "Smart Flow (ROI)": {
       "sleeve": "Smart Flow (ROI)",
-      "trades": 461,
+      "trades": 462,
       "events": 106,
-      "trades_per_event": 4.3,
-      "edge": -0.0433,
-      "t": -1.45,
+      "trades_per_event": 4.4,
+      "edge": -0.0439,
+      "t": -1.47,
       "ci95": [
-        -0.1018,
-        0.0152
+        -0.1026,
+        0.0147
       ],
       "mc_bar": 2.93,
       "oos_n": 32,
-      "oos_edge": -0.0304,
-      "net_cost": -0.044,
-      "net_stress": -0.059,
-      "boot_p": 0.9274,
+      "oos_edge": -0.0324,
+      "net_cost": -0.0453,
+      "net_stress": -0.0603,
+      "boot_p": 0.9297,
       "top1": 0.045,
       "verdict": "KILLED",
       "reasons": [
