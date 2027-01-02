@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 02:25 UTC",
+  "generated": "2027-01-02 05:22 UTC",
   "standard": {
     "min_events": 30,
     "t_min": 2.0,
@@ -41,21 +41,21 @@
     },
     "YES [10\u201350%]": {
       "sleeve": "YES [10\u201350%]",
-      "trades": 884,
+      "trades": 885,
       "events": 180,
       "trades_per_event": 4.9,
       "edge": -0.0038,
       "t": -0.21,
       "ci95": [
         -0.0388,
-        0.0311
+        0.0312
       ],
       "mc_bar": 2.93,
       "oos_n": 55,
       "oos_edge": -0.0426,
-      "net_cost": -0.0165,
-      "net_stress": -0.0315,
-      "boot_p": 0.5912,
+      "net_cost": -0.017,
+      "net_stress": -0.032,
+      "boot_p": 0.5908,
       "top1": 0.014,
       "verdict": "KILLED",
       "reasons": [
