@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-02 01:22 UTC",
+  "generated": "2027-01-02 02:25 UTC",
   "standard": {
     "min_events": 30,
     "t_min": 2.0,
@@ -41,21 +41,21 @@
     },
     "YES [10\u201350%]": {
       "sleeve": "YES [10\u201350%]",
-      "trades": 883,
+      "trades": 884,
       "events": 180,
       "trades_per_event": 4.9,
-      "edge": -0.004,
-      "t": -0.22,
+      "edge": -0.0038,
+      "t": -0.21,
       "ci95": [
-        -0.039,
-        0.031
+        -0.0388,
+        0.0311
       ],
       "mc_bar": 2.93,
       "oos_n": 55,
-      "oos_edge": -0.0433,
-      "net_cost": -0.0161,
-      "net_stress": -0.0311,
-      "boot_p": 0.5948,
+      "oos_edge": -0.0426,
+      "net_cost": -0.0165,
+      "net_stress": -0.0315,
+      "boot_p": 0.5912,
       "top1": 0.014,
       "verdict": "KILLED",
       "reasons": [
@@ -122,21 +122,21 @@
     },
     "YES [20\u201340%]": {
       "sleeve": "YES [20\u201340%]",
-      "trades": 481,
+      "trades": 482,
       "events": 154,
       "trades_per_event": 3.1,
       "edge": -0.0244,
       "t": -0.93,
       "ci95": [
-        -0.0755,
+        -0.0756,
         0.0268
       ],
       "mc_bar": 2.93,
       "oos_n": 47,
-      "oos_edge": -0.0871,
-      "net_cost": -0.033,
-      "net_stress": -0.048,
-      "boot_p": 0.8217,
+      "oos_edge": -0.0873,
+      "net_cost": -0.0336,
+      "net_stress": -0.0486,
+      "boot_p": 0.8221,
       "top1": 0.013,
       "verdict": "KILLED",
       "reasons": [
